@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Biomimetic PPO for Li-ion Battery Thermal Management"
+type: software
+license: MIT
+repository-code: "https://github.com/alperenblr/biomimetic-ppo-battery-thermal-management"
+authors:
+  - family-names: "Yağcı"
+    given-names: "Mustafa"
+    orcid: "https://orcid.org/0000-0003-2911-3909"
+  - family-names: "Aydın"
+    given-names: "Alperen"
+    orcid: "https://orcid.org/0009-0002-0580-9434"
+  - family-names: "Bilir"
+    given-names: "Alperen"
+    orcid: "https://orcid.org/0009-0006-3225-8841"
+preferred-citation:
+  type: article
+  title: "Biomimetic reinforcement learning based on animal behaviors: An intelligent decision architecture for lithium-ion battery thermal management in electric vehicles"
+  authors:
+    - family-names: "Yağcı"
+      given-names: "Mustafa"
+    - family-names: "Aydın"
+      given-names: "Alperen"
+    - family-names: "Bilir"
+      given-names: "Alperen"
+  journal: "Intelligent Data Analysis"
+  year: 2026
+  doi: "10.1177/1088467X261510475"
