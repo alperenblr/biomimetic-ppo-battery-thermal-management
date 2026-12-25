@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# NASA RBU dataset (download separately, see README)
+*.mat
+dataset/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
